@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./dc-bundle.js"></script>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <title>Services | Daehan Engineers</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@200;300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <style>
+    body { margin: 0; background: #F7F8FA; }
+    a { text-decoration: none; }
+    ::selection { background: #C9820A; color: #fff; }
+  </style>
+</helmet>
+
+<dc-import name="NavHeader" current-page="services" transparent="{{ false }}" hint-size="100%,84px"></dc-import>
+<dc-import name="PageHero" eyebrow="Services" title="Process engineering services." subtitle="From simulation through P&ID development, scoped individually or combined into a full process package." hint-size="100%,320px"></dc-import>
+
+<section style="padding:100px 24px;font-family:'Libre Franklin',system-ui,sans-serif;">
+  <div style="width:100%;max-width:1280px;margin:0 auto;">
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(11,37,69,.08);border:1px solid rgba(11,37,69,.08);">
+      <sc-for list="{{ services }}" as="svc" hint-placeholder-count="21">
+        <div style="background:#fff;padding:36px 32px;position:relative;">
+          <div style="font-size:11px;font-weight:500;letter-spacing:.18em;color:#5A6B82;">{{ svc.n }}</div>
+          <h3 style="font-size:20px;font-weight:300;margin:14px 0 10px;color:#0B2545;line-height:1.25;">{{ svc.title }}</h3>
+          <p style="font-size:13.5px;color:#5A6B82;line-height:1.6;margin:0;">{{ svc.desc }}</p>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<section style="background:#E7ECF2;padding:100px 24px;font-family:'Libre Franklin',system-ui,sans-serif;">
+  <div style="width:100%;max-width:1280px;margin:0 auto;display:grid;grid-template-columns:1fr 1.3fr;gap:80px;">
+    <div>
+      <span style="font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:#C9820A;">Basic Design Package Development</span>
+      <h2 style="font-size:clamp(24px,2.8vw,32px);font-weight:200;margin:18px 0 16px;color:#0E1726;max-width:20ch;">Basis for detailed engineering and procurement.</h2>
+      <p style="font-size:15px;line-height:1.7;color:#5A6B82;max-width:48ch;margin:0;">Coordinated process-design documentation for detailed engineering, procurement and project execution. Deliverables are scoped to the project and available data, and may include the items below.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px 32px;align-content:start;">
+      <sc-for list="{{ bdpItems }}" as="item" hint-placeholder-count="16">
+        <div style="display:flex;gap:12px;align-items:baseline;padding:10px 0;border-bottom:1px solid rgba(11,37,69,.08);">
+          <span style="width:5px;height:5px;border-radius:50%;background:#C9820A;flex:0 0 auto;transform:translateY(-3px);"></span>
+          <span style="font-size:14px;color:#2A3445;line-height:1.4;">{{ item }}</span>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<section style="padding:100px 24px;font-family:'Libre Franklin',system-ui,sans-serif;">
+  <div style="width:100%;max-width:1280px;margin:0 auto;display:grid;grid-template-columns:1fr 1.3fr;gap:80px;">
+    <div>
+      <span style="font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:#C9820A;">Engineering Subcontracting Support</span>
+      <h2 style="font-size:clamp(24px,2.8vw,32px);font-weight:200;margin:18px 0 16px;color:#0E1726;max-width:22ch;">Flexible support for defined work packages.</h2>
+      <p style="font-size:15px;line-height:1.7;color:#5A6B82;max-width:48ch;margin:0;">Daehan Engineers provides process-engineering support to EPC contractors, engineering consultancies, licensors, equipment vendors and plant owners, either as an independent subcontractor or as an extension of the client's project team.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px 32px;align-content:start;">
+      <sc-for list="{{ subcontractItems }}" as="item" hint-placeholder-count="12">
+        <div style="display:flex;gap:12px;align-items:baseline;padding:10px 0;border-bottom:1px solid rgba(11,37,69,.08);">
+          <span style="width:5px;height:5px;border-radius:50%;background:#C9820A;flex:0 0 auto;transform:translateY(-3px);"></span>
+          <span style="font-size:14px;color:#2A3445;line-height:1.4;">{{ item }}</span>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<section style="background:#E7ECF2;padding:100px 24px;font-family:'Libre Franklin',system-ui,sans-serif;">
+  <div style="width:100%;max-width:1280px;margin:0 auto;display:grid;grid-template-columns:1fr 1.3fr;gap:80px;">
+    <div>
+      <span style="font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:#C9820A;">Process Safety and Risk Study Support</span>
+      <h2 style="font-size:clamp(24px,2.8vw,32px);font-weight:200;margin:18px 0 16px;color:#0E1726;max-width:22ch;">Preparation through action closeout.</h2>
+      <p style="font-size:15px;line-height:1.7;color:#5A6B82;max-width:48ch;margin:0 0 16px;">Daehan Engineers provides technical preparation, engineering input, workshop documentation, and action-closeout support for process safety and risk studies. Services may be delivered directly to plant owners or as a subcontract work package for EPC contractors, engineering consultancies, licensors, and specialist safety consultants.</p>
+      <p style="font-size:14px;line-height:1.65;color:#5A6B82;max-width:48ch;margin:0;">Independent facilitation, formal SIL assessment, QRA modelling, or certification will only be offered when suitably qualified specialists are included in the agreed project scope.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px 32px;align-content:start;">
+      <sc-for list="{{ processSafetyItems }}" as="item" hint-placeholder-count="22">
+        <div style="display:flex;gap:12px;align-items:baseline;padding:10px 0;border-bottom:1px solid rgba(11,37,69,.08);">
+          <span style="width:5px;height:5px;border-radius:50%;background:#C9820A;flex:0 0 auto;transform:translateY(-3px);"></span>
+          <span style="font-size:14px;color:#2A3445;line-height:1.4;">{{ item }}</span>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<section style="background:#0B2545;color:#fff;padding:80px 24px;font-family:'Libre Franklin',system-ui,sans-serif;">
+  <div style="width:100%;max-width:1280px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:24px;">
+    <h2 style="font-size:clamp(24px,3vw,34px);font-weight:200;margin:0;max-width:26ch;">Not sure which service your scope needs?</h2>
+    <a href="contact.dc.html" style="display:inline-flex;align-items:center;height:52px;padding:0 28px;font-size:12px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;background:#C9820A;color:#fff;border-radius:2px;white-space:nowrap;" style-hover="background:#E0A23C;">Discuss Your Project</a>
+  </div>
+</section>
+
+<dc-import name="SiteFooter" hint-size="100%,320px"></dc-import>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      services: [
+        { n: '01', title: 'Feasibility Studies', desc: 'Early-stage technical and process evaluation to support project screening and investment decisions.' },
+        { n: '02', title: 'Conceptual Design', desc: 'Process concept development and option evaluation ahead of basic engineering.' },
+        { n: '03', title: 'Basic Design Package Development', desc: 'Coordinated process-design documentation establishing the basis for detailed engineering and procurement.' },
+        { n: '04', title: 'FEED Support', desc: 'Process engineering support through Front-End Engineering Design.' },
+        { n: '05', title: 'Basic & Detailed Engineering Support', desc: 'Process engineering support spanning basic engineering through detailed design.' },
+        { n: '06', title: 'Process Simulation', desc: 'Steady-state process modeling to validate design basis and support downstream engineering decisions.' },
+        { n: '07', title: 'Heat & Material Balance', desc: 'Balances developed, checked and reconciled across process units and utility systems.' },
+        { n: '08', title: 'Equipment Sizing', desc: 'Vessels, separators, pumps and rotating equipment sized to confirmed process duty.' },
+        { n: '09', title: 'Hydraulic Calculations', desc: 'Pressure-drop and flow-assurance calculations across process and utility piping systems.' },
+        { n: '10', title: 'Line Sizing', desc: 'Line sizing to velocity, erosional and noise criteria consistent with project engineering standards.' },
+        { n: '11', title: 'Utility System Design', desc: 'Steam, cooling water, fuel gas, instrument air and other utility system design support.' },
+        { n: '12', title: 'Heat Exchanger Design & Rating', desc: 'Shell-and-tube and air-cooled exchanger thermal design and rating in HTRI and Aspen EDR.' },
+        { n: '13', title: 'Flare & Relief System Studies', desc: 'Relief-load development and flare network hydraulic studies for process safety systems.' },
+        { n: '14', title: 'PSV Calculations', desc: 'Pressure safety valve sizing calculations across governing overpressure scenarios.' },
+        { n: '15', title: 'Process Control Narratives', desc: 'Control philosophy and narrative documentation to support instrumentation and control design.' },
+        { n: '16', title: 'Instrument Datasheet Preparation', desc: 'Process data for instruments prepared and checked to support instrumentation design, procurement and vendor review.' },
+        { n: '17', title: 'PFD & P&ID Development and Review', desc: 'Process flow diagrams and piping and instrumentation diagrams developed and reviewed for IFC readiness.' },
+        { n: '18', title: 'Troubleshooting & Debottlenecking', desc: 'Root-cause process troubleshooting and capacity debottlenecking for operating facilities.' },
+        { n: '19', title: 'Technical Documentation', desc: 'Design basis memoranda, calculation packages and engineering reports prepared to a reviewable standard.' },
+        { n: '20', title: 'EPC & Subcontracting Support', desc: 'Flexible process-engineering resources for defined work packages, peak workloads, and project delivery support.' },
+        { n: '21', title: 'Process Safety and Risk Study Support', desc: 'Technical preparation, engineering input, workshop documentation, and action-closeout support for HAZID, HAZOP, LOPA, SIL, and related risk reviews.' },
+      ],
+      bdpItems: [
+        'Design basis and process description',
+        'Feedstock, product and utility specifications',
+        'Process simulations',
+        'Heat and material balances',
+        'Process flow diagrams',
+        'Utility flow diagrams',
+        'Preliminary P&IDs',
+        'Equipment sizing calculations',
+        'Equipment and instrument process datasheets',
+        'Equipment, line and utility lists',
+        'Hydraulic and line-sizing calculations',
+        'Control and operating philosophies',
+        'Relief-load calculations and preliminary relief-system design',
+        'Utility-consumption summary',
+        'Process safeguarding and shutdown requirements',
+      ],
+      subcontractItems: [
+        'Process-engineering work packages',
+        'Basic Design Package preparation',
+        'FEED and detailed-engineering support',
+        'Process simulation and calculations',
+        'Equipment sizing and datasheets',
+        'Instrument datasheet preparation',
+        'PFD and P&ID development or review',
+        'Utility and offsite studies',
+        'Process control narratives',
+        'Engineering-document checking',
+        'Peak-workload and schedule-recovery support',
+        'Remote project support',
+      ],
+      processSafetyItems: [
+        'HAZID – Hazard Identification Study',
+        'HAZOP – Hazard and Operability Study',
+        'ENVID – Environmental Identification Study',
+        'OHID – Occupational Health Identification Study',
+        'Constructability and operability reviews',
+        'Design safety reviews',
+        'LOPA – Layers of Protection Analysis support',
+        'SIL classification and verification support',
+        'QRA – Quantitative Risk Assessment data preparation support',
+        'Fire and explosion risk study input',
+        'Bow-tie analysis support',
+        'Alarm rationalization support',
+        'Relief and flare-system review',
+        'Safety-critical equipment and performance-standard support',
+        'Cause and Effect Matrix development and review',
+        'Safeguarding and shutdown philosophy preparation',
+        'HAZOP node identification and marked-up P&IDs',
+        'Study worksheets, workshop minutes, and final reports',
+        'Recommendation and action tracking',
+        'Technical response and closeout documentation',
+        'P&ID and design-document updates after safety reviews',
+      ],
+    };
+  }
+}
+
+</script>
+</body>
+</html>

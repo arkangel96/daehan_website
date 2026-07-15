@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./dc-bundle.js"></script>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <title>Experience | Daehan Engineers</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@200;300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <style>
+    body { margin: 0; background: #F7F8FA; }
+    a { text-decoration: none; }
+    ::selection { background: #C9820A; color: #fff; }
+  </style>
+</helmet>
+
+<dc-import name="NavHeader" current-page="experience" transparent="{{ false }}" hint-size="100%,84px"></dc-import>
+<dc-import name="PageHero" eyebrow="Professional Experience" title="Representative process engineering project work." subtitle="Selected scope across refining, petrochemical and utility facilities." hint-size="100%,320px"></dc-import>
+
+<section style="padding:64px 24px 100px;font-family:'Libre Franklin',system-ui,sans-serif;">
+  <div style="width:100%;max-width:1280px;margin:0 auto;">
+    <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(11,37,69,.08);border:1px solid rgba(11,37,69,.08);">
+      <sc-for list="{{ projects }}" as="p" hint-placeholder-count="6">
+        <div style="background:#fff;padding:40px;">
+          <div style="font-size:11px;font-weight:500;letter-spacing:.18em;color:#C9820A;">{{ p.category }}</div>
+          <h3 style="font-size:22px;font-weight:200;margin:14px 0 10px;color:#0B2545;">{{ p.title }}</h3>
+          <p style="font-size:14px;color:#5A6B82;line-height:1.65;margin:0 0 16px;">{{ p.desc }}</p>
+          <div style="font-size:11px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:#5A6B82;">{{ p.scope }}</div>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<dc-import name="SiteFooter" hint-size="100%,320px"></dc-import>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      projects: [
+        { category: 'Refining', title: 'Crude Distillation Unit Support', desc: 'Process engineering support on an atmospheric distillation unit, including heat and material balance updates and column hydraulic checks.', scope: 'Process Simulation · Hydraulics' },
+        { category: 'Refining', title: 'Hydroprocessing Unit Revamp', desc: 'Equipment sizing verification and exchanger rating in support of a hydroprocessing unit capacity revamp.', scope: 'Equipment Sizing · Exchanger Rating' },
+        { category: 'Petrochemical', title: 'Aromatics Process Unit', desc: 'Process simulation and line sizing support for a petrochemical aromatics processing unit.', scope: 'Simulation · Line Sizing' },
+        { category: 'Utilities', title: 'Flare & Relief System Study', desc: 'Relief-load development and flare network hydraulic study for a refinery utility and offsite system.', scope: 'Relief Systems · Flarenet' },
+        { category: 'Refining', title: 'P&ID Development and Review', desc: 'Development and technical review of process flow diagrams and P&IDs for a refinery process unit.', scope: 'PFD/P&ID · Documentation' },
+        { category: 'Chemical', title: 'Utility System Design Support', desc: 'Steam and cooling-water system design support for a chemical process facility.', scope: 'Utility Systems · Hydraulics' },
+      ],
+    };
+  }
+}
+
+</script>
+</body>
+</html>

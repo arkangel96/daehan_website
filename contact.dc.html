@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./dc-bundle.js"></script>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <title>Contact | Daehan Engineers</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@200;300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <style>
+    body { margin: 0; background: #F7F8FA; }
+    a { text-decoration: none; }
+    input, textarea, select { font-family: 'Libre Franklin', system-ui, sans-serif; }
+    ::selection { background: #C9820A; color: #fff; }
+  </style>
+</helmet>
+
+<dc-import name="NavHeader" current-page="contact" transparent="{{ false }}" hint-size="100%,84px"></dc-import>
+<dc-import name="PageHero" eyebrow="Contact" title="Discuss your project." subtitle="Share a brief description of your scope and preferred contact method. We respond directly." hint-size="100%,320px"></dc-import>
+
+<section style="padding:100px 24px;font-family:'Libre Franklin',system-ui,sans-serif;">
+  <div style="width:100%;max-width:1280px;margin:0 auto;display:grid;grid-template-columns:1fr 1.3fr;gap:96px;">
+    <div>
+      <span style="font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:#C9820A;">Contact Information</span>
+      <div style="margin-top:32px;display:grid;gap:28px;">
+        <div>
+          <div style="font-size:10px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:#C9820A;margin-bottom:6px;">Email</div>
+          <div style="font-size:16px;font-weight:300;color:#0E1726;"><a href="mailto:contact@daehanengineers.com" style="color:#0E1726;" style-hover="color:#C9820A;">contact@daehanengineers.com</a></div>
+        </div>
+        <div>
+          <div style="font-size:10px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:#C9820A;margin-bottom:6px;">Phone</div>
+          <div style="font-size:16px;font-weight:300;color:#0E1726;"><a href="tel:+821083670955" style="color:#0E1726;" style-hover="color:#C9820A;">+82 10-8367-0955</a></div>
+        </div>
+        <div>
+          <div style="font-size:10px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:#C9820A;margin-bottom:6px;">Location</div>
+          <div style="font-size:16px;font-weight:300;color:#0E1726;">Geumcheon-gu, Seoul, South Korea</div>
+        </div>
+        <div>
+          <div style="font-size:10px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:#C9820A;margin-bottom:6px;">Response Time</div>
+          <div style="font-size:16px;font-weight:300;color:#0E1726;">Within 1–2 business days</div>
+        </div>
+        <div>
+          <div style="font-size:10px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:#C9820A;margin-bottom:6px;">Web</div>
+          <div style="font-size:16px;font-weight:300;color:#0E1726;">daehanengineers.com</div>
+        </div>
+      </div>
+    </div>
+
+    <form style="background:#fff;padding:48px;border:1px solid rgba(11,37,69,.08);box-shadow:0 1px 2px rgba(11,37,69,.04),0 8px 24px -12px rgba(11,37,69,.10);" onsubmit="{{ handleSubmit }}">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-bottom:24px;">
+        <div style="display:flex;flex-direction:column;gap:8px;">
+          <label style="font-size:10px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:#5A6B82;">Name</label>
+          <input required="" placeholder="Your name" style="background:transparent;border:0;border-bottom:1px solid rgba(11,37,69,.16);font-size:16px;font-weight:300;color:#0E1726;padding:12px 0;outline:none;" style-focus="border-bottom-color:#C9820A;"/>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:8px;">
+          <label style="font-size:10px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:#5A6B82;">Company</label>
+          <input placeholder="Organization" style="background:transparent;border:0;border-bottom:1px solid rgba(11,37,69,.16);font-size:16px;font-weight:300;color:#0E1726;padding:12px 0;outline:none;" style-focus="border-bottom-color:#C9820A;"/>
+        </div>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-bottom:24px;">
+        <div style="display:flex;flex-direction:column;gap:8px;">
+          <label style="font-size:10px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:#5A6B82;">Email</label>
+          <input type="email" required="" placeholder="you@company.com" style="background:transparent;border:0;border-bottom:1px solid rgba(11,37,69,.16);font-size:16px;font-weight:300;color:#0E1726;padding:12px 0;outline:none;" style-focus="border-bottom-color:#C9820A;"/>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:8px;">
+          <label style="font-size:10px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:#5A6B82;">Project Type</label>
+          <select style="background:transparent;border:0;border-bottom:1px solid rgba(11,37,69,.16);font-size:16px;font-weight:300;color:#0E1726;padding:12px 0;outline:none;">
+            <option>Process Simulation</option>
+            <option>Equipment Sizing</option>
+            <option>Heat Exchanger Design</option>
+            <option>Flare & Relief Studies</option>
+            <option>PFD / P&ID Development</option>
+            <option>Troubleshooting / Debottlenecking</option>
+            <option>Other</option>
+          </select>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:8px;margin-bottom:24px;">
+        <label style="font-size:10px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:#5A6B82;">Project Description</label>
+        <textarea rows="4" placeholder="Brief description of the unit, scope and timeline" style="background:transparent;border:0;border-bottom:1px solid rgba(11,37,69,.16);font-size:16px;font-weight:300;color:#0E1726;padding:12px 0;outline:none;resize:vertical;min-height:90px;" style-focus="border-bottom-color:#C9820A;"></textarea>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:8px;margin-bottom:32px;">
+        <label style="font-size:10px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:#5A6B82;">Preferred Contact Method</label>
+        <div style="display:flex;gap:24px;margin-top:6px;">
+          <label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#0E1726;font-weight:300;"><input type="radio" name="contactMethod" value="Email" defaultChecked=""/> Email</label>
+          <label style="display:flex;align-items:center;gap:8px;font-size:14px;color:#0E1726;font-weight:300;"><input type="radio" name="contactMethod" value="Phone"/> Phone</label>
+        </div>
+      </div>
+      <button type="submit" style="display:inline-flex;align-items:center;height:52px;padding:0 28px;font-size:12px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;background:#C9820A;color:#fff;border:0;border-radius:2px;cursor:pointer;" style-hover="background:#E0A23C;">{{ submitLabel }}</button>
+    </form>
+  </div>
+</section>
+
+<dc-import name="SiteFooter" hint-size="100%,320px"></dc-import>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { submitted: false };
+
+  renderVals() {
+    return {
+      submitLabel: this.state.submitted ? 'Inquiry Sent' : 'Send Inquiry',
+      handleSubmit: (e) => {
+        e.preventDefault();
+        this.setState({ submitted: true });
+      },
+    };
+  }
+}
+
+</script>
+</body>
+</html>

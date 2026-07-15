@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./dc-bundle.js"></script>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <title>Technical Capabilities — Daehan Engineers</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@200;300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <style>
+    body { margin: 0; background: #F7F8FA; }
+    a { text-decoration: none; }
+    ::selection { background: #C9820A; color: #fff; }
+  </style>
+</helmet>
+
+<dc-import name="NavHeader" current-page="capabilities" transparent="{{ false }}" hint-size="100%,84px"></dc-import>
+<dc-import name="PageHero" eyebrow="Technical Capabilities" title="Industry-standard simulation and design software." subtitle="Simulation, exchanger rating, relief-system design and 3D review, using standard EPC industry platforms." hint-size="100%,320px"></dc-import>
+
+<section style="padding:100px 24px;font-family:'Libre Franklin',system-ui,sans-serif;">
+  <div style="width:100%;max-width:1280px;margin:0 auto;">
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(11,37,69,.08);border:1px solid rgba(11,37,69,.08);">
+      <sc-for list="{{ tools }}" as="tool" hint-placeholder-count="13">
+        <div style="background:#fff;padding:28px 24px;min-height:150px;display:flex;flex-direction:column;justify-content:space-between;">
+          <div style="font-size:10px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:#5A6B82;">{{ tool.cat }}</div>
+          <div>
+            <h4 style="font-size:17px;font-weight:400;margin:0 0 6px;color:#0B2545;">{{ tool.name }}</h4>
+            <p style="font-size:12.5px;color:#5A6B82;line-height:1.55;margin:0;">{{ tool.use }}</p>
+          </div>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<dc-import name="SiteFooter" hint-size="100%,320px"></dc-import>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      tools: [
+        { cat: 'Simulation', name: 'Aspen HYSYS', use: 'Steady-state process simulation.' },
+        { cat: 'Simulation', name: 'Aspen Plus', use: 'Rigorous process and reaction modeling.' },
+        { cat: 'Simulation', name: 'PRO/II', use: 'Process simulation for licensor cross-checks.' },
+        { cat: 'Simulation', name: 'UniSim', use: 'Steady-state and dynamic process simulation.' },
+        { cat: 'Heat Transfer', name: 'HTRI', use: 'Shell-and-tube exchanger thermal design and rating.' },
+        { cat: 'Heat Transfer', name: 'Aspen EDR', use: 'Exchanger design and rating cross-checks.' },
+        { cat: 'Relief Systems', name: 'Flarenet', use: 'Flare network hydraulic and sizing studies.' },
+        { cat: 'Hydraulics', name: 'AFT Fathom', use: 'Piping network hydraulic analysis.' },
+        { cat: 'Relief Systems', name: 'FRNC-5PC', use: 'Fire relief and PSV sizing calculations.' },
+        { cat: 'CAD', name: 'AutoCAD', use: 'PFD, P&ID and general drafting.' },
+        { cat: 'CAD', name: 'Navisworks', use: '3D model review and clash coordination.' },
+        { cat: 'Calculation', name: 'Excel', use: 'Engineering calculation workbooks and datasheets.' },
+        { cat: 'Calculation', name: 'Python', use: 'Custom calculation scripts and data processing.' },
+      ],
+    };
+  }
+}
+
+</script>
+</body>
+</html>

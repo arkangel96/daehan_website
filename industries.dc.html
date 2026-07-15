@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./dc-bundle.js"></script>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <title>Industries | Daehan Engineers</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@200;300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <style>
+    body { margin: 0; background: #F7F8FA; }
+    a { text-decoration: none; }
+    ::selection { background: #C9820A; color: #fff; }
+  </style>
+</helmet>
+
+<dc-import name="NavHeader" current-page="industries" transparent="{{ false }}" hint-size="100%,84px"></dc-import>
+<dc-import name="PageHero" eyebrow="Industries" title="Process engineering for the energy sector." subtitle="Daehan Engineers serves owners, operators and EPC contractors across the following industries." hint-size="100%,320px"></dc-import>
+
+<section style="padding:100px 24px;font-family:'Libre Franklin',system-ui,sans-serif;">
+  <div style="width:100%;max-width:1280px;margin:0 auto;">
+    <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(11,37,69,.08);border:1px solid rgba(11,37,69,.08);">
+      <sc-for list="{{ industries }}" as="ind" hint-placeholder-count="7">
+        <div style="background:#fff;padding:40px;">
+          <div style="width:24px;height:1px;background:#C9820A;margin-bottom:20px;"></div>
+          <h3 style="font-size:21px;font-weight:300;margin:0 0 10px;color:#0B2545;">{{ ind.title }}</h3>
+          <p style="font-size:14px;color:#5A6B82;line-height:1.65;margin:0;max-width:52ch;">{{ ind.desc }}</p>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<section style="background:#0B2545;color:#fff;padding:80px 24px;font-family:'Libre Franklin',system-ui,sans-serif;">
+  <div style="width:100%;max-width:1280px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:24px;">
+    <h2 style="font-size:clamp(24px,3vw,34px);font-weight:200;margin:0;max-width:26ch;">Working in a related industry? Get in touch.</h2>
+    <a href="contact.dc.html" style="display:inline-flex;align-items:center;height:52px;padding:0 28px;font-size:12px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;background:#C9820A;color:#fff;border-radius:2px;white-space:nowrap;" style-hover="background:#E0A23C;">Discuss Your Project</a>
+  </div>
+</section>
+
+<dc-import name="SiteFooter" hint-size="100%,320px"></dc-import>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      industries: [
+        { title: 'Oil & Gas', desc: 'Upstream-adjacent process facilities, gas processing and associated infrastructure.' },
+        { title: 'Refineries', desc: 'Crude distillation, conversion, treating and utility units within refinery complexes.' },
+        { title: 'Petrochemicals', desc: 'Process units producing olefins, aromatics and derivative petrochemical products.' },
+        { title: 'Chemical Plants', desc: 'Specialty and bulk chemical process units requiring detailed process engineering support.' },
+        { title: 'Utilities & Offsites', desc: 'Steam, cooling water, flare and tankage systems supporting process operations.' },
+        { title: 'Power & Energy', desc: 'Process and utility systems within power generation and energy-adjacent facilities.' },
+        { title: 'EPC Contractors', desc: 'Engineering support to EPC and EPCm organizations during proposal, FEED and detail design phases.' },
+      ],
+    };
+  }
+}
+
+</script>
+</body>
+</html>
