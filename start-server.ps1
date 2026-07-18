@@ -4,7 +4,7 @@ Set-Location -LiteralPath $PSScriptRoot
 $port = 8080
 $prefix = "http://127.0.0.1:$port/"
 $root = (Get-Location).Path
-$url = "${prefix}index.dc.html"
+$url = "${prefix}index.html"
 
 $listener = New-Object System.Net.HttpListener
 $listener.Prefixes.Add($prefix)
@@ -41,6 +41,7 @@ $mime = @{
   ".gif"  = "image/gif"
   ".ico"  = "image/x-icon"
   ".txt"  = "text/plain; charset=utf-8"
+  ".xml"  = "application/xml; charset=utf-8"
   ".map"  = "application/json"
   ".woff" = "font/woff"
   ".woff2"= "font/woff2"

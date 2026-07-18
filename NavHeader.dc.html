@@ -14,7 +14,7 @@
 </helmet>
 <header style="position:fixed;left:0;right:0;top:0;z-index:100;height:84px;display:flex;align-items:center;background:{{ headerBg }};backdrop-filter:{{ headerBlur }};-webkit-backdrop-filter:{{ headerBlur }};border-bottom:{{ headerBorder }};transition:background .3s cubic-bezier(.22,1,.36,1),backdrop-filter .3s cubic-bezier(.22,1,.36,1),border-color .3s cubic-bezier(.22,1,.36,1);font-family:'Libre Franklin',system-ui,sans-serif;">
   <div style="width:100%;max-width:1280px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;gap:24px;">
-    <a href="index.dc.html" style="display:flex;flex-direction:column;color:#fff;line-height:1;">
+    <a href="index.html" style="display:flex;flex-direction:column;color:#fff;line-height:1;">
       <span style="font-size:20px;font-weight:200;letter-spacing:.05em;">DAEHAN <span style="color:#C9820A;">ENGINEERS</span></span>
       <span style="font-size:9px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.55);margin-top:4px;">Process Engineering Consultancy</span>
     </a>
@@ -50,7 +50,7 @@ class Component extends DCLogic {
     const solidLook = !transparent || this.state.scrolled;
 
     const navItems = [
-      { href: 'index.dc.html', label: 'Home', key: 'home' },
+      { href: 'index.html', label: 'Home', key: 'home' },
       { href: 'about.dc.html', label: 'About', key: 'about' },
       { href: 'services.dc.html', label: 'Services', key: 'services' },
       { href: 'industries.dc.html', label: 'Industries', key: 'industries' },
