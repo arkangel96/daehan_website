@@ -22,10 +22,24 @@ This chat does **not** sync across devices. GitHub + this file do.
 ## Do this first (order)
 1. Search companies (done — trial list below)
 2. You review list (Approve / Maybe / Skip)
-3. Draft emails for approved only
-4. You review emails
-5. Hostinger send (later)
+3. Draft emails — **done for Approve-guess companies** in `outreach/drafts/`
+4. You review emails tomorrow morning
+5. Hostinger send (tomorrow — copy/paste from drafts; no Cursor hookup required for first batch)
 6. Night Cursor Automation (after trial feels right)
+
+## Email drafts ready (NOT sent)
+Folder: `outreach/drafts/`
+- 01 EPS UAE
+- 02 Almeer Kuwait
+- 03 Arabi Enertech Kuwait
+- 04 Fourier International
+- 05 Midas EPC UAE
+- 06 MEC Oman
+- 07 PetroSpan UAE
+- 09 MUE Group Iraq
+
+Replace `[Your Name]`, `[Your Hostinger email]`, and verify To: addresses before sending.
+**Hostinger was NOT connected.** Do that tomorrow only if you still want automation; for now Hostinger webmail copy/paste is enough.
 
 ## Trial target list (Middle East, mid-size — not Aramco-scale)
 
