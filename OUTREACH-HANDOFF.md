@@ -1,6 +1,6 @@
 # Outreach handoff (continue at office)
 
-Last updated: 2026-07-19 (home session)
+Last updated: 2026-07-19 (home session) — email drafts added
 
 ## What this is
 Notes so you can continue the Daehan Engineers outreach work on another computer.
